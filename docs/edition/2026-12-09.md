@@ -8,8 +8,7 @@ Published on 9 December 2026
 
 ## In this edition:
 
-* [Upcoming Open Mics](#upcoming-open-mics)
-	* [This Week’s Open Mic with Wes Nordgren](#this-weeks-open-mic-with-wes-nordgren)
+* [This Week’s Open Mic with Wes Nordgren](#this-weeks-open-mic-with-wes-nordgren)
 * [Version Updates](#version-updates)
 	* [Loop Updates](#loop-updates)
 	* [iOS Updates: Reminder](#ios-updates-reminder)
@@ -27,35 +26,17 @@ Published on 9 December 2026
 
 - - -
 
-## Upcoming Open Mics
-
-_<span translate="no">Loop and Learn</span>_: Informal Discussion (`Open Mic`) virtual meetings are scheduled on the second Thursday of each month and the fourth Saturday of each month.
-
-### This Week’s Open Mic with Wes Nordgren
+## This Week’s Open Mic with Wes Nordgren
 
 Join us as we welcome Wes Nordgren, new President of the Board of Directors at Nightscout Foundation. We’ll talk about how the Foundation works, how it supports open source, and what Wes sees as the role of the user community in its future.
 
 Is there something you’ve always been curious about? Come get your questions answered!
 
 * **Date:** Thursday, 10 December 2026
-* **Time:** 11 a.m. PT · 2 p.m. ET · 8 p.m. CET (19:00 UTC)
+* **Time:** 19:00 UTC
 * **Join us on Zoom:** [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
 
-#### Calendar
-
-| Topic | Recorded? | Time | Date |
-| - | - | - | - |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 2nd Thursday<br>with Wes Nordgren<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1)| no | 19:00 UTC | 10 December 2026 |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 26 December 2026 |
-
-#### Permanent Link to Join
-
-Video Conference Sessions use the following links every month. Notice - they now have easy-to-remember shortcuts:
-
-* `English Open Mic`: [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
-* `Italian Open Mic`: [loopandlearn.org/zoomit](https://loopandlearn.org/zoomit)
-
-#### Time Zone Converter
+**No Saturday Open Mic in December:** We are skipping the Saturday `Open Mic` this month, since the fourth Saturday falls on 26 December. The Saturday `Open Mic` is normally held on the fourth Saturday of the month at 21:00 UTC.
 
 Need help figuring out when an event happens in your time zone? Try the [SavvyTime: UTC Converter](https://savvytime.com/converter/utc).
 
@@ -67,7 +48,7 @@ Need help figuring out when an event happens in your time zone? Try the [SavvyTi
 
 **Not one, but TWO releases happened this week**
 
-- please use v3.14.15 (not v3.14.14)
+- Please use v3.14.15 (not v3.14.14)
 
 **What used to be `next-dev` is now `dev`**
 
