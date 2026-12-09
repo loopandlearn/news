@@ -44,14 +44,14 @@ Need help figuring out when an event happens in your time zone? Try the [SavvyTi
 
 ### Loop Updates
 
-Not one, but TWO big updates have been released this week! And two others were released since our last mention in the News!
+**Not one, but TWO releases happened this week**
 
-* Loop v3.14.15 is the newest release and is strongly recommended for all Loopers, except those on `next-dev`
-* What _was_ `next-dev` is now `dev`
-* Loop is undergoing rapid updates - please check in for them frequently
-* Check out all the details in [LoopDocs](https://loopkit.github.io/loopdocs/version/releases/#loop-releases)
+- please use v3.14.15 (not v3.14.14)
 
-Please post questions and comments in this location of Zulip chat: [Loop > Loop v3.14.15 Questions](https://loop.zulipchat.com/#narrow/channel/148543-Loop/topic/Loop.20v3.2E14.2E15.20Questions/with/647446859)
+**What used to be `next-dev` is now `dev`**
+
+* If you build from the `dev` branch - your next build will be v3.17.0
+* This branch (`dev`) has the work-in-progress version of what will be `Loop 4`
 
 New topics in LoopDocs:
 
@@ -60,6 +60,10 @@ New topics in LoopDocs:
     * **This is BIG - if you build `dev` now, you will get the work-in-progress for Loop 4!**
 * The addition of Dana support to both [released code](https://loopkit.github.io/loopdocs/setup/add-pump/#dana-setup) (v3.14.15) and to [`dev` branch](https://loopkit.github.io/loopdocs/version/development/#status-for-dana-support)
 * The addition of the [Tandem Mobi open beta support](https://loopkit.github.io/loopdocs/version/development/#status-for-tandem-mobi-support) to the `dev` branch
+
+Please post questions and comments in this location of Zulip chat: [Loop > Loop v3.14.15 Questions](https://loop.zulipchat.com/#narrow/channel/148543-Loop/topic/Loop.20v3.2E14.2E15.20Questions/with/647446859)
+
+If you are testing the `dev` branch, use this location of Zulip chat: [Development > Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/648667320)
 
 ### iOS Updates: Reminder
 
@@ -81,7 +85,7 @@ Here’s how to get Eversense updates when using it with OS-AID. You can tempora
 
 Lately, many Loop and Trio browser builds have been failing or getting cancelled before they even start. GitHub runs these builds on a pool of Mac computers (called “runners”), and there haven’t been enough runners available lately, so the build waits and eventually gives up. This happens mostly during U.S. weekday business hours.
 
-**Our suggestion:** Start your build between 8 p.m. and 4 a.m. US Eastern (01:00–09:00 UTC) on a weekday, or any time on a weekend. This is the schedule now used by the **Request Off-Peak Build** feature.
+**Our suggestion:** Start your build between 8 p.m. and 4 a.m. US Eastern (01:00–09:00 UTC) on a weekday, or any time on a weekend.
 
 **Why:** We looked at a sampling of 500 forks each for Loop and Trio from the past month. Overnight and on weekends, almost none failed: Loop had no overnight failures at all, and Trio had only a handful out of thousands. Weekday daytime was much worse. At some times of day, more than a quarter of builds couldn’t get a runner.
 
