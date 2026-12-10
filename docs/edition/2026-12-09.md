@@ -13,11 +13,10 @@ Published on 9 December 2026
 	* [Loop Updates](#loop-updates)
 	* [iOS Updates: Reminder](#ios-updates-reminder)
 	* [AAPS 4.0.0 is Released](#aaps-400-is-released)
-	* [Pro Tip: Eversense Updates](#pro-tip-eversense-updates)
+	* [Pro Tip: Eversense Transmitter Updates](#pro-tip-eversense-updates)
 * [When to Browser Build: Timing Makes a Difference](#when-to-browser-build-timing-makes-a-difference)
 * [Mobi is in the House!](#mobi-is-in-the-house)
 * [Leave the Betas to the Pros](#leave-the-betas-to-the-pros)
-* [Pro Tip: Libre 3+](#pro-tip-libre-3)
 * [Go Bag Checklist](#go-bag-checklist)
 * [Gratitude](#gratitude)
 * [Yusuf’s Story](#yusufs-story)
@@ -75,9 +74,9 @@ When you update your iOS, Automatic Updates is automatically turned ON. Be sure 
 
 Here’s the [update info](https://www.facebook.com/groups/AndroidAPSUsers/posts/4667440090144038/). A year of hard work and months of testing went into it. Congrats to the AAPS team! And now the [docs are available in Italian](https://androidaps.readthedocs.io/it/latest/)!
 
-### Pro Tip: Eversense Updates
+### Pro Tip: Eversense Transmitter Updates
 
-Here’s how to get Eversense updates when using it with OS-AID. You can temporarily disconnect the CGM in Loop or Trio. Just remember that automatic BG updates will stop until you reconnect it. Once it's removed, use the Eversense app to establish the connection with your transmitter, following the setup instructions provided there. Finally, switch back to your OS-AID app.
+Here’s how to get Eversense Transmitter updates when using it with OS-AID. You can temporarily disconnect the CGM in Loop or Trio. Just remember that automatic BG updates will stop until you reconnect it. Once it's removed, use the Eversense app to establish the connection with your transmitter, following the setup instructions provided there. Finally, after the Transmitter is updated switch back to your OS-AID app.
 
 * [More about Eversense and OS-AID](https://loopkit.github.io/loopdocs/setup/add-cgm/#eversense-e3365)
 
@@ -132,12 +131,6 @@ Stay off iOS betas on the phones you rely on.
 Our mentors recently helped a user whose freshly built app showed a white screen and closed right away. The app was fine. The phone was running an early iOS 27.2 beta that was missing a small piece the app needs, so any app built with the current Xcode can crash at launch on it. Updating iOS fixed it.
 
 Betas are test versions, and apps are built and tested for the released versions of iOS. On a phone that runs or follows your diabetes apps, stick to the released iOS. If you joined the beta program, update to the latest released version and turn off Beta Updates in Settings → General → Software Update.
-
-- - -
-
-## Pro Tip: Libre 3+
-
-You can switch a FreeStyle Libre 3+ sensor between Loop, Trio and xDrip4iOS, even between different phones… just not the official app!
 
 - - -
 
