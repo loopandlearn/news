@@ -76,7 +76,7 @@ Here’s the [update info](https://www.facebook.com/groups/AndroidAPSUsers/posts
 
 ### Pro Tip: Eversense Transmitter Updates
 
-Here’s how to get Eversense Transmitter updates when using it with OS-AID. You can temporarily disconnect the CGM in Loop or Trio. Just remember that automatic BG updates will stop until you reconnect it. Once it's removed, use the Eversense app to establish the connection with your transmitter, following the setup instructions provided there. Finally, after the Transmitter is updated switch back to your OS-AID app.
+Here’s how to get Eversense Transmitter firmware updates when using it with OS-AID. You can temporarily disconnect the CGM in Loop or Trio. Just remember that automatic BG updates will stop until you reconnect it. Once it's removed, use the Eversense app to establish the connection with your transmitter, following the setup instructions provided there. Finally, after the Transmitter is updated switch back to your OS-AID app.
 
 * [More about Eversense and OS-AID](https://loopkit.github.io/loopdocs/setup/add-cgm/#eversense-e3365)
 
@@ -88,7 +88,7 @@ Lately, many Loop and Trio browser builds have been failing or getting cancelled
 
 **Our suggestion:** Start your build between 8 p.m. and 4 a.m. US Eastern (01:00–09:00 UTC) on a weekday, or any time on a weekend.
 
-**Why:** We looked at a sampling of 500 forks each for Loop and Trio from the past month. Overnight and on weekends, almost none failed: Loop had no overnight failures at all, and Trio had only a handful out of thousands. Weekday daytime was much worse. At some times of day, more than a quarter of builds couldn’t get a runner.
+**Why:** We looked at a sampling of 500 forks each for Loop and Trio from the past month. Overnight and on weekends, almost none failed: Loop had no overnight failures at all, and Trio had only a handful. Weekday daytime was much worse.
 
 - - -
 
@@ -128,15 +128,18 @@ AAPS Users: Refer to [this Discord channel](https://discord.com/channels/6299525
 
 Stay off iOS betas on the phones you rely on.
 
-Our mentors recently helped a user whose freshly built app showed a white screen and closed right away. The app was fine. The phone was running an early iOS 27.2 beta that was missing a small piece the app needs, so any app built with the current Xcode can crash at launch on it. Updating iOS fixed it.
+Our mentors recently helped a user whose freshly-built app showed a white screen and closed right away. The app was fine. The phone was running an early iOS 27.2 beta that was missing a small piece the app needs, so any app built with the current Xcode can crash at launch on it. Updating iOS fixed it.
 
-Betas are test versions, and apps are built and tested for the released versions of iOS. On a phone that runs or follows your diabetes apps, stick to the released iOS. If you joined the beta program, update to the latest released version and turn off Beta Updates in Settings → General → Software Update.
+Betas are test versions, and apps are built and tested for the released versions of iOS. A looping phone is a medical device, so
+you should stick to the released iOS. If you joined the beta
+program, update to the latest released version and turn off
+Beta Updates in Settings → General → Software Update.
 
 - - -
 
 ## Go Bag Checklist
 
-Do you have a “Go Bag” packed in case of an emergency (or in case you get whisked away for a surprise long weekend 😉)? If not, we urge you to get packed! You never know when you’ll be glad you did. Here’s a handy and [helpful checklist](https://t1dto100.com/wp-content/uploads/2026/07/T1Dto100-GoBag-Checklist.pdf), courtesy of our friends at T1Dto100, to use to get your Go Bag packed with all the things you might need to manage diabetes and more.
+Do you have a “Go Bag” packed in case of an emergency (or in case you get whisked away for a surprise long weekend 😉)? If not, we urge you to get packed! You never know when you’ll be glad you did. Here’s a handy and [helpful checklist](https://t1dto100.com/wp-content/uploads/2026/07/T1Dto100-GoBag-Checklist.pdf), courtesy of our friends at [T1Dto100](https://www.t1dto100.org/), to use to get your Go Bag packed with all the things you might need to manage diabetes and more.
 
 - - -
 
