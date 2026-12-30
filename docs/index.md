@@ -2,189 +2,230 @@
 
 _Master Your DIY `Closed-Loop` Insulin Delivery System_
 
-Published on 9 December 2026
+Published on 31 December 2026
 
 - - -
 
 ## In this edition:
 
-* [This Week’s Open Mic with Wes Nordgren](#this-weeks-open-mic-with-wes-nordgren)
+* [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
 * [Version Updates](#version-updates)
-	* [Loop Updates](#loop-updates)
-	* [iOS Updates: Reminder](#ios-updates-reminder)
-	* [AAPS 4.0.0 is Released](#aaps-400-is-released)
-	* [Pro Tip: Eversense Transmitter Updates](#pro-tip-eversense-updates)
-* [When to Browser Build: Timing Makes a Difference](#when-to-browser-build-timing-makes-a-difference)
-* [Mobi is in the House!](#mobi-is-in-the-house)
-* [Leave the Betas to the Pros](#leave-the-betas-to-the-pros)
-* [Go Bag Checklist](#go-bag-checklist)
-* [Gratitude](#gratitude)
-* [Yusuf’s Story](#yusufs-story)
+	* [Loop 3.14.17](#loop-31417)
+	* [Trio 1.1.0](#trio-110)
+	* [LoopFollow 9.0 and 9.1.0](#loopfollow-90-and-910)
+* [Don’t Wait Until Your Build Is About to Expire!](#dont-wait-until-your-build-is-about-to-expire)
+* [New to Looping? Start Here!](#new-to-looping-start-here)
+* [A Conversation with Nightscout Foundation’s Wes Nordgren](#a-conversation-with-nightscout-foundations-wes-nordgren)
+* [A Big Step Forward for Open-Source AID in the 2027 ADA Standards](#a-big-step-forward-for-open-source-aid-in-the-2027-ada-standards)
+* [xDrip Facebook Group Has Been Restored](#xdrip-facebook-group-has-been-restored)
+* [Time Out for Caregivers](#time-out-for-caregivers)
+* [HORMONITOR: Helping AID Understand More About Life](#hormonitor-helping-aid-understand-more-about-life)
+* [Celebrating with Alcohol?](#celebrating-with-alcohol)
 * [FaceBook Q&A](#facebook-qa)
+* [Thank You](#thank-you)
 * [Helpful Links](#helpful-links)
 
 - - -
 
-## This Week’s Open Mic with Wes Nordgren
+## Xcode Cloud: A New Build Option
 
-Join us as we welcome Wes Nordgren, new President of the Board of Directors at Nightscout Foundation. We’ll talk about how the Foundation works, how it supports open source, and what Wes sees as the role of the user community in its future.
+An urgent situation has created challenges for people building their Loop, Trio and LoopFollow apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
 
-Is there something you’ve always been curious about? Come get your questions answered!
+Xcode Cloud is Apple’s build service. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.
 
-* **Date:** Thursday, 10 December 2026
-* **Time:** 19:00 UTC
-* **Join us on Zoom:** [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
-
-**No Saturday Open Mic in December:** We are skipping the Saturday `Open Mic` this month, since the fourth Saturday falls on 26 December. The Saturday `Open Mic` is normally held on the fourth Saturday of the month at 21:00 UTC.
-
-Need help figuring out when an event happens in your time zone? Try the [SavvyTime: UTC Converter](https://savvytime.com/converter/utc).
+This has been an enormous community effort. Our global team has been working around the clock to help builders navigate the changes, troubleshoot problems, and keep their apps running. We are especially grateful to the developers who have stepped up to find solutions during this rapidly changing situation, and to the mentors and volunteers helping people through the process.
 
 - - -
 
 ## Version Updates
 
-### Loop Updates
+### Loop 3.14.17
 
-**Not one, but TWO releases happened this week**
+Loop 3.14.17 was released 29 December 2026. This release fixes an occasional crash when opening the Loop app.
 
-- Please use v3.14.15 (not v3.14.14)
+**Browser builders:**
 
-**What used to be `next-dev` is now `dev`**
+Building with a browser is not recommended right now. If your app expires within the next 30 days and you don’t use Loop and Learn Customizations, use Xcode Cloud. Otherwise, we recommend waiting to rebuild while this rapidly changing situation settles.
 
-* If you build from the `dev` branch - your next build will be v3.17.0
-* This branch (`dev`) has the work-in-progress version of what will be `Loop 4`
+**Xcode Cloud builders:**
 
-New topics in LoopDocs:
+* If you participated in Xcode Cloud testing, build again and install the new version.
+* Loop now displays its expiration date and warns you before it stops working.
+* The build script is ready for automatic builds, but automatic builds aren’t available yet.
+* **Check your customizations!** Only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` may be left out without warning. This can affect how Loop doses.
 
-* The [Loop v3.14.15](https://loopkit.github.io/loopdocs/version/releases/#loop-v31415) release
-* The transition from [`next-dev` to `dev`](https://loopkit.github.io/loopdocs/version/development/#update-history)
-    * **This is BIG - if you build `dev` now, you will get the work-in-progress for Loop 4!**
-* The addition of Dana support to both [released code](https://loopkit.github.io/loopdocs/setup/add-pump/#dana-setup) (v3.14.15) and to [`dev` branch](https://loopkit.github.io/loopdocs/version/development/#status-for-dana-support)
-* The addition of the [Tandem Mobi open beta support](https://loopkit.github.io/loopdocs/version/development/#status-for-tandem-mobi-support) to the `dev` branch
+More information:
 
-Please post questions and comments in this location of Zulip chat: [Loop > Loop v3.14.15 Questions](https://loop.zulipchat.com/#narrow/channel/148543-Loop/topic/Loop.20v3.2E14.2E15.20Questions/with/647446859)
+* [Loop Release Notes](https://loopkit.github.io/loopdocs/version/releases/)
+* [Questions? Visit Loop Zulipchat](https://loop.zulipchat.com/)
 
-If you are testing the `dev` branch, use this location of Zulip chat: [Development > Loop dev](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Loop.20dev/with/648667320)
+### Trio 1.1.0
 
-### iOS Updates: Reminder
+Trio 1.1.0 - Frosty Gummy Clusters was released 19 December 2026. This big release includes 1,000+ commits and 160+ merged pull requests from 34 contributors, 16 of them first-timers!
 
-When you update your iOS, Automatic Updates is automatically turned ON. Be sure to go in and turn it OFF as soon as you update your phone so you won’t get caught off guard by an untested iOS version.
+**Highlights:**
 
-### AAPS 4.0.0 is Released
+* Tandem Mobi support, directly over Bluetooth
+* Dexcom G6, ONE, G7, ONE+ and Stelo pair directly with Trio. No Dexcom app needed
+* Direct to watch: with a Dexcom G6 or G7, your Apple Watch reads the sensor itself
+* Libre 2 / 2+ sensors from outside Europe now work
+* Therapy profiles: switch between sets of settings by hand, on a schedule, or from LoopFollow
+* New alarm sounds, spoken alarms, and new Falling Fast / Rising Fast alarms
+* Adaptive glucose smoothing, Apple Watch complications, Remind Me to Eat, PDF statistics export, Report a Problem from inside Trio, and much more
 
-Here’s the [update info](https://www.facebook.com/groups/AndroidAPSUsers/posts/4667440090144038/). A year of hard work and months of testing went into it. Congrats to the AAPS team! And now the [docs are available in Italian](https://androidaps.readthedocs.io/it/latest/)!
+**Before you update:**
 
-### Pro Tip: Eversense Transmitter Updates
+* Browser Build: first add your Trio App Group to the Trio Watch App and Trio Watch Complication identifiers. Follow [these steps](https://github.com/nightscout/Trio/blob/main/fastlane/testflight.md#add-app-group-to-bundle-identifiers).
+* Some changes affect dosing. Please read Dosing Changes in the release notes.
+* Pump with 0.01 U/h basal steps (for example Dana-i)? After updating, open Settings → Therapy → Basal Rates, check every row and tap Save once.
+* Dexcom G5 is no longer supported. Pick another CGM after updating. Until you do, Trio cannot loop.
 
-Here’s how to get Eversense Transmitter firmware updates when using it with OS-AID. You can temporarily disconnect the CGM in Loop or Trio. Just remember that automatic BG updates will stop until you reconnect it. Once it's removed, use the Eversense app to establish the connection with your transmitter, following the setup instructions provided there. Finally, after the Transmitter is updated switch back to your OS-AID app.
+More information:
 
-* [More about Eversense and OS-AID](https://loopkit.github.io/loopdocs/setup/add-cgm/#eversense-e3365)
+* [Trio 1.1.0 full release notes](https://github.com/nightscout/Trio/releases/tag/v1.1.0)
 
-- - -
+### LoopFollow 9.0 and 9.1.0
 
-## When to Browser Build: Timing Makes a Difference
+**LoopFollow 9.0** introduced several major features:
 
-Lately, many Loop and Trio browser builds have been failing or getting cancelled before they even start. GitHub runs these builds on a pool of Mac computers (called “runners”), and there haven’t been enough runners available lately, so the build waits and eventually gives up. This happens mostly during U.S. weekday business hours.
+* **LF Hub:** An online service that sends alarms, app icon badges, Live Activities, and Speak BG to family members’ phones through push notifications; LoopFollow no longer needs to remain running in the background; Hub alarms can ring through silent mode
+* **Remote Profiles:** Create, edit, rename, delete, and activate profiles remotely, including scheduled switches
+* **Remote treatments:** New safeguards for remote boluses and carbs help prevent commands from being carried out when treatments have changed since the command was sent
+* **Loop meal settings:** Adjust absorption time and how far ahead carbs can be entered to match your Loop build
+* **Trio remote meals:** “Adjust meal time” replaces “Schedule for later,” allowing meals to be entered earlier or later than now
+* **Android:** LoopFollow is now available for Android 12 and newer, including a Wear OS watch app; most iPhone features are included, although LF Hub and a few iPhone-specific features aren’t available on Android
 
-**Our suggestion:** Start your build between 8 p.m. and 4 a.m. US Eastern (01:00–09:00 UTC) on a weekday, or any time on a weekend.
+There are also improvements to the insulin activity graph, IOB forecast, Apple Watch, alarms, Live Activities, and more, shared in the [LF 9.0.0 Release Announcement](https://www.facebook.com/groups/1281905676265126/?multi_permalinks=1854508119004876) on Facebook.
 
-**Why:** We looked at a sampling of 500 forks each for Loop and Trio from the past month. Overnight and on weekends, almost none failed: Loop had no overnight failures at all, and Trio had only a handful. Weekday daytime was much worse.
+**LoopFollow 9.1.0 and LoopFollow Android (LFA) 9.1.0** followed with additional fixes and improvements:
 
-- - -
+* Improved Not Looping alarm handling when Nightscout has an incorrect or future loop time
+* Fixes for duplicate Live Activity cards
+* LF Hub now identifies whether the latest BG reading came from Dexcom or Nightscout
+* Improved graph and statistics displays
+* A more visible Confirm button when activating or canceling a remote override
+* Clearer identifier names when building additional LoopFollow apps
 
-## Mobi is in the House!
+The iOS 9.1.0 release introduces support for Xcode Cloud building.
 
-**More options for automated insulin delivery**
+The Android 9.1.0 release includes corresponding improvements to alarms, statistics, graphs, and remote override confirmation. Run your builder as usual to get LFA.
 
-The diabetes technology landscape continues to evolve. Following support for Omnipod 5, Tandem Mobi support is now in open beta testing for Loop, Trio, and AndroidAPS (AAPS)!
+**LF Hub works with any Nightscout server.** It doesn’t need to be hosted in the same place as your Nightscout instance. [Learn more about LF Hub](https://loopfollowdocs.org/hub/lf-hub-overview/)
 
-This gives experienced users familiar with Mobi and open-source automated insulin delivery (OS-AID) another pump option to explore, with greater flexibility in how they manage their diabetes. Support is still in beta and has not yet been included in stable releases.
+More information:
 
-A big thank-you to the developers, testers, volunteers, and donors whose time and dedication make projects like this possible. It's exciting to see these community-driven efforts continue to expand the options available to people living with diabetes.
+* [LoopFollow 9.1.0 iOS Announcement](https://www.facebook.com/groups/loopfollowlnl/permalink/1871602457295442)
+* [LoopFollow 9.1.0 Android Announcement](https://www.facebook.com/groups/loopfollowlnl/permalink/1872602200528801)
+* [LF Hub Overview](https://loopfollowdocs.org/hub/lf-hub-overview/)
+* [LoopFollow for Android](https://loopfollowdocs.org/android/lf-android/)
+* [Full LoopFollow Release History](https://loopfollowdocs.org/faqs/lf-history/)
 
-Those interested in testing should be prepared for frequent changes, regular rebuilds, and active participation in the community discussions on Zulip (Loop) or Discord (Trio and AndroidAPS).
-
-**One additional consideration:** The Tandem Mobi pump will vibrate or beep every five minutes, so be sure to take this into account before deciding to test.
-
-Loop Users: Refer to:
-
-* [Zulip chat topic](https://loop.zulipchat.com/#narrow/channel/144182-development/topic/Tandem.20Mobi.20Open.20Beta/with/647591938)
-* [LoopDocs](https://loopkit.github.io/loopdocs/setup/add-pump/#tandem-mobi-setup)
-* You must use the Loop `dev` branch for Mobi
-
-Trio Users: Refer to:
-
-* [this Discord channel](https://discord.com/channels/1020905149037813862/1316480087771582505)
-* [TrioDocs](https://triodocs.org/install/build/requirements/devices/pump/)
-* You must use the Trio `dev` branch for Mobi
-
-AAPS Users: Refer to [this Discord channel](https://discord.com/channels/629952586895851530/1341876855543824426)
-
-* [Testing Docs](https://andyrozman.github.io/AAPS_Tandem_Testing/)
-
-- - -
-
-## Leave the Betas to the Pros
-
-Stay off iOS betas on the phones you rely on.
-
-Our mentors recently helped a user whose freshly-built app showed a white screen and closed right away. The app was fine. The phone was running an early iOS 27.2 beta that was missing a small piece the app needs, so any app built with the current Xcode can crash at launch on it. Updating iOS fixed it.
-
-Betas are test versions, and apps are built and tested for the released versions of iOS. A looping phone is a medical device, so
-you should stick to the released iOS. If you joined the beta
-program, update to the latest released version and turn off
-Beta Updates in Settings → General → Software Update.
+Thank you to everyone contributing code, ideas, bug reports, documentation, and testing. These releases represent a tremendous amount of community effort!
 
 - - -
 
-## Go Bag Checklist
+## Don’t Wait Until Your Build Is About to Expire!
 
-Do you have a “Go Bag” packed in case of an emergency (or in case you get whisked away for a surprise long weekend 😉)? If not, we urge you to get packed! You never know when you’ll be glad you did. Here’s a handy and [helpful checklist](https://t1dto100.com/wp-content/uploads/2026/07/T1Dto100-GoBag-Checklist.pdf), courtesy of our friends at [T1Dto100](https://www.t1dto100.org/), to use to get your Go Bag packed with all the things you might need to manage diabetes and more.
+We know life gets busy. Sometimes rebuilding an app slips down the to-do list until that expiration date is suddenly right around the corner. Please don’t wait until the last minute to build or ask for help!
 
-- - -
+**Schedule rebuilding on your calendar as a recurring event, and give yourself a couple weeks’ lead time.**
 
-## Gratitude
+Build processes change, Apple Developer accounts can need attention, and GitHub or Xcode Cloud builds can encounter problems. Getting started early gives you time to work through those issues without the added pressure of an app that’s about to expire.
 
-We like to share some of the messages we get from time to time: gratitude for the apps, the updates, the help with building, settings, information, community…
+As always, if you’re having trouble, reach out. Our mentors and community members are here to help.
 
-> I just needed to say THANK YOU again! M had surgery this AM and it was the most awesome thing to be able to monitor and dose him vs relying on surgery people we never met.
-
-> So very thankful for everyone involved in this community. Your commitment and unwavering support is truly remarkable, exceptional, and life-giving. Thank you for all that you do for this community!
-
-> Grateful for those who reverse engineered the pods and the CGMs, enabling the creation of Loop and OpenAPS, and Trio. Grateful for Katie DiSimone who helped make all this usable and written down for a broader community and the current developers.
-
-> I just want to say a big THANK YOU for doing the Open Mic session last Sat eve. There were many hidden gems of info and you were so patient in answering our questions.
-
-> A big thank you to everyone in the Loop development community - you people really care!
-
-> I truly thank the developers we have working with us on the Loop Project. I am so thankful to be able to use all of the variety of Omnipod pumps I currently have. After 80 hours with my last DASH pod on I have just started an old Classic "Eros" pod from circa 2022-23 and it is working phenomenally with my EmaLink! Thank you for interoperability, developers! 😍
-
-> Although I don’t understand the world of programming, I do understand the power of collaboration, mutual support, and the willingness to share knowledge so that others can benefit from it too.
-> Thanks to work like this, thousands of people with diabetes around the world are living better, safer, and more independent lives today. My family is one of them. If diabetes is part of your life, I believe this community and its story deserve your attention.
-
-> WHOA!!!! I’m gonna say it for the tenth time this week. Just when LoopFollow can’t get any better, it does.
+**A little advance planning can save a lot of stress!**
 
 - - -
 
-## Yusuf’s Story
+## New to Looping? Start Here!
 
-_Loopers Doing Awesome Things_
+Getting started can feel like a lot. Our Quick Start Guide is a great place to begin, with information to help you understand the process and find your way.
 
-> I am a software developer for the Istanbul Technical University Robotics Search and Rescue Team (ITU RAKE), and I have also been living with Type 1 diabetes for 6 years. Recently, at the prestigious Intelligent Ground Vehicle Competition (IGVC) held in Detroit, Michigan, USA, our team achieved second place in the world among 28 competing teams with our autonomous vehicle, “Ayaz”. As a software developer, my role was to ensure that Ayaz successfully navigated complex obstacles and reached its target using artificial intelligence and autonomous algorithms.
->
-> Yet, in the background, amidst the immense stress and adrenaline rush of the competition, I also had to manage my own biological algorithm: my blood sugar. Just as our vehicle processed data from its Lidar and camera sensors in fractions of a second to stay on track, I managed to stay on my own track thanks to technology and open-source (DIY) diabetes management tools. This global achievement in the US has become the most concrete proof for me that Type 1 diabetes is never a barrier to reaching high-performance engineering goals and dreams.
+* [Loop and Learn Quick Start Guide](https://www.loopandlearn.org/quick-start-guide)
+
+- - -
+
+## A Conversation with Nightscout Foundation’s Wes Nordgren
+
+Wes Nordgren, Nightscout Foundation’s new President, recently joined us to share some history and his vision for the foundation in the next few years. It was a great and moving conversation and we urge everyone to [watch the recorded conversation](https://youtu.be/woBdHC4r-bA).
+
+- - -
+
+## A Big Step Forward for Open-Source AID in the 2027 ADA Standards
+
+The American Diabetes Association’s 2027 Standards of Care include an important milestone for the open-source AID community: a Grade A recommendation that healthcare professionals support and provide diabetes management advice to people who choose to use open-source AID systems. (Recommendation 7.30)
+
+Two additional recommendations (7.31, 7.32) call on manufacturers to provide secure, real-time software access to their diabetes devices and to make commercial AID algorithms open source, allowing users and healthcare professionals to better understand how these systems work and their risks and benefits.
+
+This is meaningful recognition of the open-source community and the people who have worked to develop, study, support and use these systems. The next step is making sure these recommendations translate into real-world support from healthcare providers.
+
+Are your healthcare professionals familiar with the new recommendations? Are they supporting your use of open-source AID? We’d like to hear about your experiences.
+
+* [Share your experiences](https://forms.gle/qtXrDSjoPngZj3PV9)
+* [Read the 2027 ADA Standards of Care, Section 7: Diabetes Technology](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in)
+
+- - -
+
+## xDrip Facebook Group Has Been Restored
+
+The original [xDrip Facebook group](https://www.facebook.com/groups/xDripG5/) is back up and running. XDrip is an Android OS app and XDrip4iOS is its partner app for iPhone users.
+
+- - -
+
+## Time Out for Caregivers
+
+Caring for a child or teenager with type 1 diabetes can be a full-time job, even when it isn’t your actual job! Our friends at Integrated Diabetes Services offer a Time Out Program for caregivers of children and teens with T1D.
+
+If you or someone you know could use some support, take a look!
+
+* [Learn about the Time Out Program](https://integrateddiabetes.com/time-out-program-for-caregivers-of-kids-or-teens-with-type-1-diabetes/)
+
+- - -
+
+## HORMONITOR: Helping AID Understand More About Life
+
+**Your AID sees your glucose, but not your life. Let’s change that!**
+
+Our friends at the Hasso Plattner Institute in Potsdam, Germany, invite adults using OS-AID systems to participate in an exciting research opportunity.
+
+The HORMONITOR study aims to better understand how sleep, stress, illness, hormonal changes, and other aspects of everyday life influence glucose levels and insulin needs. The research team, led by Professor Katarina Braune, who is herself an OS-AID user, is planning a six-month, fully remote observational study.
+
+Participants will share data from their automated insulin delivery system and a wearable device, such as a smartwatch or smart ring, and complete short questionnaires. Don’t have a compatible wearable? The study team can lend you one!
+
+The study is open to adults aged 18 and older living with type 1 diabetes who use Trio, AndroidAPS, or another eligible oref-based AID system. Interest from around the world is welcome, although participation will need to be confirmed for each country.
+
+**This is an observational study.** Researchers will learn from the information participants share. They will not change your AID algorithm, system settings, or diabetes treatment.
+
+Interested in learning more? The short registration form takes just a few minutes. Registering your interest does not enroll you or commit you to participating. The team will provide additional information before the planned early 2027 start.
+
+* [Participate in HORMONITOR](https://forms.cloud.microsoft/e/arRifYmQTq)
+
+- - -
+
+## Celebrating with Alcohol?
+
+[“Alcohol and Diabetes: How to Protect Yourself from Drunk You!”](https://tcoyd.org/2026/02/alcohol-and-diabetes/) is an article from our friends at TCOYD that many may find helpful this New Year’s Eve- and beyond. Even if you’re not partaking, there’s plenty of interesting information- and it could help you help a friend! TCOYD has other great articles about diabetes and alcohol- search their website to learn more- it’s “edutaining”!
 
 - - -
 
 ## FaceBook Q&A
 
-* [AI pull requests and code changes in AAPS](https://www.facebook.com/groups/1900195340201874/?multi_permalinks=4669214213299959)
-* [Want to follow and help your AAPS user remotely?](https://www.facebook.com/groups/1900195340201874/?multi_permalinks=4668561303365250)
-* [Can I change carb entries remotely using LoopFollow?](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4634737180116083)
-* [Why do remote commands time out?](https://www.facebook.com/share/p/19yaCP8Zrj/)
-* [Fine-tuning Trio UAM Minutes](https://www.facebook.com/groups/1351938092206709/?multi_permalinks=2291987921535050)
-* [Excellent advice for long-haul trips](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4595517297371405)
-* [Nocturne through Nightscout Pro?](https://www.facebook.com/groups/755655389579424/?multi_permalinks=1572978947847060) [(and see this post, too)](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4595285334061268)
+There is a tremendous amount of knowledge shared in our Facebook groups. Here are some discussions worth finding and saving! Click on each question to read the discussion and see what our community members have to say!
+
+* [Eversense with Loop](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4685597731696694)
+* [Tandem Mobi and Eversense](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4688248194764981)
+* [Running with OS-AID](https://www.facebook.com/groups/1351938092206709/?multi_permalinks=2338389760228199)
+
+- - -
+
+## Thank You
+
+A giant “THANK YOU” to everyone who develops, tests, documents, shares knowledge, answers questions, attends our Open Mics, and helps others find their way!
+
+The technology keeps evolving, but it’s the people behind the community who make it possible.
+
+Thank you for being part of Loop and Learn and Happy New Year! ❤️
 
 - - -
 
