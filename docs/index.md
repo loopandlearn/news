@@ -8,7 +8,11 @@ Published on 31 December 2026
 
 ## In this edition:
 
+* [Don’t Panic: We Can Help!](#dont-panic-we-can-help)
 * [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
+	* [Build Now or Wait?](#build-now-or-wait)
+	* [Short Steps for Xcode Cloud](#short-steps-for-xcode-cloud)
+	* [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud)
 * [Version Updates](#version-updates)
 	* [Loop 3.14.17](#loop-31417)
 	* [Trio 1.1.0](#trio-110)
@@ -27,11 +31,57 @@ Published on 31 December 2026
 
 - - -
 
+## Don’t Panic: We Can Help!
+
+Building has been harder than usual lately, and a lot is changing quickly. If your app has plenty of time left, you do not need to do anything today. If your app expires soon, there is a way to build it, and there are people ready to help you.
+
+**Less than a week left on your build?** Ask for help now. _<span translate="no">Loop and Learn</span>_ mentors have been helping people in this situation get a new version, so they are not left without their app. Post in the [Loop and Learn Facebook group](https://www.facebook.com/groups/LOOPandLEARN) and say which app you use and the date it expires.
+
+- - -
+
 ## Xcode Cloud: A New Build Option
 
 An urgent situation has created challenges for people building their Loop, Trio and LoopFollow apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
 
 Xcode Cloud is Apple’s build service. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.
+
+### Build Now or Wait?
+
+* **Your app expires within the next 30 days:** build now with Xcode Cloud
+    * If you use customizations, read [the section about them](#customizations-are-coming-to-xcode-cloud) first
+    * If you use the released version of Trio, see the note for Trio below
+* **You have more time than that:** wait for the flurry of updates to settle; the steps are still changing, and building should be easier once they do
+
+To find the date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.
+
+**Trio:** For now, Xcode Cloud works only with the `dev` branch, the development version of Trio. Do not switch to `dev` only to use Xcode Cloud. If you use the released version and your app expires soon, ask for help.
+
+### Short Steps for Xcode Cloud
+
+You need a paid Apple Developer account, a free GitHub account and an iPhone. You set it up once. These steps are for the Loop app:
+
+1. In the TestFlight app, open your Loop app, if you have it there, and turn off **Automatic Updates**
+1. On your iPhone, open [Set Up Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud-setup/) in Safari, and choose the guide that fits you: one is for people who have built with a browser, and the other is for everyone else
+1. Follow the guide to add a shortcut to your iPhone; the shortcut does much of the work
+1. Run the shortcut when the guide tells you to, choose `main`, the released version, and start your build
+1. When the build appears in TestFlight, install it over the app you have; **do not delete your app first**, so you keep your settings and history
+
+After that, stop your GitHub builds, so you are not using both methods. Your app expires 90 days after it was built, so put a reminder in your calendar to install a new build every month.
+
+Full instructions for each app:
+
+* [Loop: Build with Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud/)
+* [LoopFollow: Build with Xcode Cloud](https://loopfollowdocs.org/build/lf-xcode-cloud/)
+* [Trio: Build with Xcode Cloud](https://triodocs.org/install/build/browser/xcode-cloud/) (`dev` branch only, for now)
+
+### Customizations Are Coming to Xcode Cloud
+
+If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, you have not been forgotten. The developers have written a change that lets Xcode Cloud use the customizations you added to `build_loop.yml`, the same way the GitHub build does. It has worked in test builds and is now being reviewed. We expect it in a Loop release soon.
+
+* **If you have time on your build:** wait for that release
+* **If your app expires soon:** ask for help before you build; until that release, Xcode Cloud leaves out customizations in `build_loop.yml` without telling you, and some of them change how Loop doses
+
+### Thank You to Our Builders and Helpers
 
 This has been an enormous community effort. Our global team has been working around the clock to help builders navigate the changes, troubleshoot problems, and keep their apps running. We are especially grateful to the developers who have stepped up to find solutions during this rapidly changing situation, and to the mentors and volunteers helping people through the process.
 
@@ -45,14 +95,14 @@ Loop 3.14.17 was released 29 December 2026. This release fixes an occasional cra
 
 **Browser builders:**
 
-Building with a browser is not recommended right now. If your app expires within the next 30 days and you don’t use Loop and Learn Customizations, use Xcode Cloud. Otherwise, we recommend waiting to rebuild while this rapidly changing situation settles.
+Building with a browser is not recommended right now. See [Build Now or Wait?](#build-now-or-wait) to decide what to do.
 
 **Xcode Cloud builders:**
 
 * If you participated in Xcode Cloud testing, build again and install the new version.
 * Loop now displays its expiration date and warns you before it stops working.
-* The build script is ready for automatic builds, but automatic builds aren’t available yet.
-* **Check your customizations!** Only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` may be left out without warning. This can affect how Loop doses.
+* Automatic builds are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See [Automatic Builds](https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds).
+* **Check your customizations!** Only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` are left out without warning, for now. This can affect how Loop doses. See [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud).
 
 More information:
 
@@ -75,6 +125,7 @@ Trio 1.1.0 - Frosty Gummy Clusters was released 19 December 2026. This big relea
 
 **Before you update:**
 
+* If your app is not about to expire, you can wait to build. See [Build Now or Wait?](#build-now-or-wait)
 * Browser Build: first add your Trio App Group to the Trio Watch App and Trio Watch Complication identifiers. Follow [these steps](https://github.com/nightscout/Trio/blob/main/fastlane/testflight.md#add-app-group-to-bundle-identifiers).
 * Some changes affect dosing. Please read Dosing Changes in the release notes.
 * Pump with 0.01 U/h basal steps (for example Dana-i)? After updating, open Settings → Therapy → Basal Rates, check every row and tap Save once.
@@ -128,6 +179,8 @@ Thank you to everyone contributing code, ideas, bug reports, documentation, and 
 
 We know life gets busy. Sometimes rebuilding an app slips down the to-do list until that expiration date is suddenly right around the corner. Please don’t wait until the last minute to build or ask for help!
 
+**Right now is a little different:** if your app has more than 30 days left, it is fine to wait for the updates to settle. Check your expiration date today, and put it on your calendar.
+
 **Schedule rebuilding on your calendar as a recurring event, and give yourself a couple weeks’ lead time.**
 
 Build processes change, Apple Developer accounts can need attention, and GitHub or Xcode Cloud builds can encounter problems. Getting started early gives you time to work through those issues without the added pressure of an app that’s about to expire.
@@ -169,7 +222,7 @@ Are your healthcare professionals familiar with the new recommendations? Are the
 
 ## xDrip Facebook Group Has Been Restored
 
-The original [xDrip Facebook group](https://www.facebook.com/groups/xDripG5/) is back up and running. XDrip is an Android OS app and XDrip4iOS is its partner app for iPhone users.
+The original [xDrip Facebook group](https://www.facebook.com/groups/xDripG5/) is back up and running. xDrip is an Android OS app and xDrip4iOS is its partner app for iPhone users.
 
 - - -
 
@@ -205,13 +258,13 @@ Interested in learning more? The short registration form takes just a few minute
 
 ## Celebrating with Alcohol?
 
-[“Alcohol and Diabetes: How to Protect Yourself from Drunk You!”](https://tcoyd.org/2026/02/alcohol-and-diabetes/) is an article from our friends at TCOYD that many may find helpful this New Year’s Eve- and beyond. Even if you’re not partaking, there’s plenty of interesting information- and it could help you help a friend! TCOYD has other great articles about diabetes and alcohol- search their website to learn more- it’s “edutaining”!
+[“Alcohol and Diabetes: How to Protect Yourself from Drunk You!”](https://tcoyd.org/2026/02/alcohol-and-diabetes/) is an article from our friends at TCOYD that many may find helpful this New Year’s Eve and beyond. Even if you’re not partaking, there’s plenty of interesting information, and it could help you help a friend! TCOYD has other great articles about diabetes and alcohol. Search their website to learn more; it’s “edutaining”!
 
 - - -
 
 ## FaceBook Q&A
 
-There is a tremendous amount of knowledge shared in our Facebook groups. Here are some discussions worth finding and saving! Click on each question to read the discussion and see what our community members have to say!
+There is a tremendous amount of knowledge shared in our Facebook groups. Here are some discussions worth finding and saving! Click on each topic to read the discussion and see what our community members have to say!
 
 * [Eversense with Loop](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4685597731696694)
 * [Tandem Mobi and Eversense](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4688248194764981)
