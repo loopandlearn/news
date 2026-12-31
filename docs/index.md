@@ -10,19 +10,19 @@ Published on 31 December 2026
 
 * [Upcoming Open Mics](#upcoming-open-mics)
 * [Don’t Panic: We Can Help!](#dont-panic-we-can-help)
-* [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
-	* [Build Now or Wait?](#build-now-or-wait)
-	* [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud)
-* [Version Updates](#version-updates)
-	* [Loop 3.14.17](#loop-31417)
-	* [Trio 1.1.0](#trio-110)
-	* [LoopFollow 9.0 and 9.1.0](#loopfollow-90-and-910)
-* [Don’t Wait Until Your Build Is About to Expire!](#dont-wait-until-your-build-is-about-to-expire)
 * [A Conversation with Nightscout Foundation’s Wes Nordgren](#a-conversation-with-nightscout-foundations-wes-nordgren)
 * [A Big Step Forward for Open-Source AID in the 2027 ADA Standards](#a-big-step-forward-for-open-source-aid-in-the-2027-ada-standards)
 * [xDrip Facebook Group Has Been Restored](#xdrip-facebook-group-has-been-restored)
 * [Time Out for Caregivers](#time-out-for-caregivers)
 * [HORMONITOR: Helping AID Understand More About Life](#hormonitor-helping-aid-understand-more-about-life)
+* [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
+	* [Build Now or Wait?](#build-now-or-wait)
+	* [Loop Customizations Now Work with Xcode Cloud](#loop-customizations-now-work-with-xcode-cloud)
+* [Version Updates](#version-updates)
+	* [Loop 3.14.17 and 3.14.18](#loop-31417-and-31418)
+	* [Trio 1.1.0](#trio-110)
+	* [LoopFollow 9.0 and 9.1.0](#loopfollow-90-and-910)
+* [Don’t Wait Until Your Build Is About to Expire!](#dont-wait-until-your-build-is-about-to-expire)
 * [Celebrating with Alcohol?](#celebrating-with-alcohol)
 * [FaceBook Q&A](#facebook-qa)
 * [Thank You](#thank-you)
@@ -68,6 +68,63 @@ Building has been harder than usual lately, and a lot is changing quickly. If yo
 
 - - -
 
+## A Conversation with Nightscout Foundation’s Wes Nordgren
+
+Wes Nordgren, Nightscout Foundation’s new President, recently joined us to share some history and his vision for the foundation in the next few years. It was a great and moving conversation and we urge everyone to [watch the recorded conversation](https://youtu.be/woBdHC4r-bA).
+
+- - -
+
+## A Big Step Forward for Open-Source AID in the 2027 ADA Standards
+
+The American Diabetes Association’s 2027 Standards of Care include an important milestone for the open-source AID community: a Grade A recommendation that healthcare professionals support and provide diabetes management advice to people who choose to use open-source AID systems. (Recommendation 7.30)
+
+Two additional recommendations (7.31, 7.32) call on manufacturers to provide secure, real-time software access to their diabetes devices and to make commercial AID algorithms open source, allowing users and healthcare professionals to better understand how these systems work and their risks and benefits.
+
+This is meaningful recognition of the open-source community and the people who have worked to develop, study, support and use these systems. The next step is making sure these recommendations translate into real-world support from healthcare providers.
+
+Are your healthcare professionals familiar with the new recommendations? Are they supporting your use of open-source AID? We’d like to hear about your experiences.
+
+* [Share your experiences](https://forms.gle/qtXrDSjoPngZj3PV9)
+* [Read the 2027 ADA Standards of Care, Section 7: Diabetes Technology](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in)
+
+- - -
+
+## xDrip Facebook Group Has Been Restored
+
+The original [xDrip Facebook group](https://www.facebook.com/groups/xDripG5/) is back up and running. xDrip is an Android OS app and xDrip4iOS is its partner app for iPhone users.
+
+- - -
+
+## Time Out for Caregivers
+
+Caring for a child or teenager with type 1 diabetes can be a full-time job, even when it isn’t your actual job! Our friends at Integrated Diabetes Services offer a Time Out Program for caregivers of children and teens with T1D.
+
+If you or someone you know could use some support, take a look!
+
+* [Learn about the Time Out Program](https://integrateddiabetes.com/time-out-program-for-caregivers-of-kids-or-teens-with-type-1-diabetes/)
+
+- - -
+
+## HORMONITOR: Helping AID Understand More About Life
+
+**Your AID sees your glucose, but not your life. Let’s change that!**
+
+Our friends at the Hasso Plattner Institute in Potsdam, Germany, invite adults using OS-AID systems to participate in an exciting research opportunity.
+
+The HORMONITOR study aims to better understand how sleep, stress, illness, hormonal changes, and other aspects of everyday life influence glucose levels and insulin needs. The research team, led by Professor Katarina Braune, who is herself an OS-AID user, is planning a six-month, fully remote observational study.
+
+Participants will share data from their automated insulin delivery system and a wearable device, such as a smartwatch or smart ring, and complete short questionnaires. Don’t have a compatible wearable? The study team can lend you one!
+
+The study is open to adults aged 18 and older living with type 1 diabetes who use Trio, AndroidAPS, or another eligible oref-based AID system. Interest from around the world is welcome, although participation will need to be confirmed for each country.
+
+**This is an observational study.** Researchers will learn from the information participants share. They will not change your AID algorithm, system settings, or diabetes treatment.
+
+Interested in learning more? The short registration form takes just a few minutes. Registering your interest does not enroll you or commit you to participating. The team will provide additional information before the planned early 2027 start.
+
+* [Participate in HORMONITOR](https://forms.cloud.microsoft/e/arRifYmQTq)
+
+- - -
+
 ## Xcode Cloud: A New Build Option
 
 An urgent situation has created challenges for people building their Loop, LoopCaregiver, LoopFollow and Trio apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
@@ -79,19 +136,20 @@ Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. 
 ### Build Now or Wait?
 
 * **Your app expires within the next one to two weeks:** you can build some apps with Xcode Cloud; for others, [ask mentors for help](#dont-panic-we-can-help)
-    * If you use customizations for Loop, read [the section about them](#customizations-are-coming-to-xcode-cloud) first
+    * If you use customizations for Loop, build v3.14.18 or newer, and read [the section about them](#loop-customizations-now-work-with-xcode-cloud) first
 * **You have more time than that:** wait for the flurry of updates to settle; the steps are still changing, and building should be easier once they do
 
 To find the expiration date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.
 
 **Which apps are ready for Xcode Cloud?** This is moving so fast that any list here would soon be out of date. Before you build, check for the latest news in the places listed under [Don’t Panic: We Can Help!](#dont-panic-we-can-help) For Loop, also see [Build with Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud/) in LoopDocs.
 
-### Customizations Are Coming to Xcode Cloud
+### Loop Customizations Now Work with Xcode Cloud
 
-If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, you have not been forgotten. Xcode Cloud will use the customizations you added to `build_loop.yml`, the same way the GitHub build does, starting with the planned release of Loop v3.14.18. That release may already be out by the time you read this, so check the [Loop Release Notes](https://loopkit.github.io/loopdocs/version/releases/). The Loop `dev` branch already supports customizations.
+If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, your wait is over. Starting with Loop v3.14.18, released 31 December 2026, Xcode Cloud uses the customizations you added to `build_loop.yml`, the same way the GitHub build does. It also uses those in the `patches` folder of your fork.
 
-* **If you have time on your build:** wait for v3.14.18
-* **If your app expires soon and v3.14.18 is not out yet:** ask for help before you build; with v3.14.17, Xcode Cloud leaves out customizations in `build_loop.yml` without telling you, and some of them change how Loop doses
+* **Before your next build:** check `build_loop.yml` in your fork and remove any customization you no longer want; the ones listed there are included in every build, even those Apple starts automatically on Sunday, and some of them change how Loop doses
+* **If you built v3.14.17 or older with Xcode Cloud:** customizations in `build_loop.yml` were left out without telling you; build v3.14.18 to get them back
+* **If a customization cannot be downloaded or does not fit this version:** the build stops, so you do not get an app without it; fix or remove that customization, then build again
 * **If you use customizations with another app:** only the ones you added to the build yml file, such as `build_trio.yml`, may be left out; if you have any there, ask for help before you build
 
 ### Thank You to Our Builders and Helpers
@@ -102,20 +160,24 @@ This has been an enormous community effort. Our global team has been working aro
 
 ## Version Updates
 
-### Loop 3.14.17
+### Loop 3.14.17 and 3.14.18
 
-Loop 3.14.17 was released 29 December 2026. This release fixes an occasional crash when opening the Loop app.
+**Loop 3.14.17** was released 29 December 2026:
 
-**Browser builders:**
+* Fixes an occasional crash when opening the Loop app; you do not need to build again just for this
+* An app built with Xcode Cloud now displays its expiration date and warns you before it stops working
+* Automatic builds with Xcode Cloud are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See [Automatic Builds](https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds).
 
-Building with a browser is not recommended right now. See [Build Now or Wait?](#build-now-or-wait) to decide what to do.
+**Loop 3.14.18** followed on 31 December 2026. It is for people who build with Xcode Cloud and use customizations. The Loop app itself is identical to 3.14.17 except for the version number.
 
-**Xcode Cloud builders:**
+* Xcode Cloud now uses the customizations you added to `build_loop.yml`. **Check that file before your next build.** See [Loop Customizations Now Work with Xcode Cloud](#loop-customizations-now-work-with-xcode-cloud).
 
-* If you participated in Xcode Cloud testing, build again and install the new version.
-* Loop now displays its expiration date and warns you before it stops working.
-* Automatic builds are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See [Automatic Builds](https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds).
-* **Check your customizations!** With v3.14.17, only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` are left out without warning. This can affect how Loop doses. See [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud).
+**Do you need to build again?**
+
+* **Xcode Cloud, with customizations in `build_loop.yml`:** yes, build 3.14.18
+* **Xcode Cloud, version older than 3.14.17:** yes, because that app does not warn you before it stops working
+* **Xcode Cloud, 3.14.17 without customizations:** no
+* **Everyone else:** not unless your app is about to expire; building with a browser is not recommended right now, so see [Build Now or Wait?](#build-now-or-wait) to decide what to do
 
 More information:
 
@@ -201,63 +263,6 @@ Build processes change, Apple Developer accounts can need attention, and GitHub 
 As always, if you’re having trouble, reach out. Our mentors and community members are here to help.
 
 **A little advance planning can save a lot of stress!**
-
-- - -
-
-## A Conversation with Nightscout Foundation’s Wes Nordgren
-
-Wes Nordgren, Nightscout Foundation’s new President, recently joined us to share some history and his vision for the foundation in the next few years. It was a great and moving conversation and we urge everyone to [watch the recorded conversation](https://youtu.be/woBdHC4r-bA).
-
-- - -
-
-## A Big Step Forward for Open-Source AID in the 2027 ADA Standards
-
-The American Diabetes Association’s 2027 Standards of Care include an important milestone for the open-source AID community: a Grade A recommendation that healthcare professionals support and provide diabetes management advice to people who choose to use open-source AID systems. (Recommendation 7.30)
-
-Two additional recommendations (7.31, 7.32) call on manufacturers to provide secure, real-time software access to their diabetes devices and to make commercial AID algorithms open source, allowing users and healthcare professionals to better understand how these systems work and their risks and benefits.
-
-This is meaningful recognition of the open-source community and the people who have worked to develop, study, support and use these systems. The next step is making sure these recommendations translate into real-world support from healthcare providers.
-
-Are your healthcare professionals familiar with the new recommendations? Are they supporting your use of open-source AID? We’d like to hear about your experiences.
-
-* [Share your experiences](https://forms.gle/qtXrDSjoPngZj3PV9)
-* [Read the 2027 ADA Standards of Care, Section 7: Diabetes Technology](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in)
-
-- - -
-
-## xDrip Facebook Group Has Been Restored
-
-The original [xDrip Facebook group](https://www.facebook.com/groups/xDripG5/) is back up and running. xDrip is an Android OS app and xDrip4iOS is its partner app for iPhone users.
-
-- - -
-
-## Time Out for Caregivers
-
-Caring for a child or teenager with type 1 diabetes can be a full-time job, even when it isn’t your actual job! Our friends at Integrated Diabetes Services offer a Time Out Program for caregivers of children and teens with T1D.
-
-If you or someone you know could use some support, take a look!
-
-* [Learn about the Time Out Program](https://integrateddiabetes.com/time-out-program-for-caregivers-of-kids-or-teens-with-type-1-diabetes/)
-
-- - -
-
-## HORMONITOR: Helping AID Understand More About Life
-
-**Your AID sees your glucose, but not your life. Let’s change that!**
-
-Our friends at the Hasso Plattner Institute in Potsdam, Germany, invite adults using OS-AID systems to participate in an exciting research opportunity.
-
-The HORMONITOR study aims to better understand how sleep, stress, illness, hormonal changes, and other aspects of everyday life influence glucose levels and insulin needs. The research team, led by Professor Katarina Braune, who is herself an OS-AID user, is planning a six-month, fully remote observational study.
-
-Participants will share data from their automated insulin delivery system and a wearable device, such as a smartwatch or smart ring, and complete short questionnaires. Don’t have a compatible wearable? The study team can lend you one!
-
-The study is open to adults aged 18 and older living with type 1 diabetes who use Trio, AndroidAPS, or another eligible oref-based AID system. Interest from around the world is welcome, although participation will need to be confirmed for each country.
-
-**This is an observational study.** Researchers will learn from the information participants share. They will not change your AID algorithm, system settings, or diabetes treatment.
-
-Interested in learning more? The short registration form takes just a few minutes. Registering your interest does not enroll you or commit you to participating. The team will provide additional information before the planned early 2027 start.
-
-* [Participate in HORMONITOR](https://forms.cloud.microsoft/e/arRifYmQTq)
 
 - - -
 
