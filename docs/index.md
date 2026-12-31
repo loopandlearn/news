@@ -17,7 +17,6 @@ Published on 31 December 2026
 	* [Trio 1.1.0](#trio-110)
 	* [LoopFollow 9.0 and 9.1.0](#loopfollow-90-and-910)
 * [Don’t Wait Until Your Build Is About to Expire!](#dont-wait-until-your-build-is-about-to-expire)
-* [New to Looping? Start Here!](#new-to-looping-start-here)
 * [A Conversation with Nightscout Foundation’s Wes Nordgren](#a-conversation-with-nightscout-foundations-wes-nordgren)
 * [A Big Step Forward for Open-Source AID in the 2027 ADA Standards](#a-big-step-forward-for-open-source-aid-in-the-2027-ada-standards)
 * [xDrip Facebook Group Has Been Restored](#xdrip-facebook-group-has-been-restored)
@@ -25,6 +24,7 @@ Published on 31 December 2026
 * [HORMONITOR: Helping AID Understand More About Life](#hormonitor-helping-aid-understand-more-about-life)
 * [Celebrating with Alcohol?](#celebrating-with-alcohol)
 * [FaceBook Q&A](#facebook-qa)
+* [Upcoming Open Mics](#upcoming-open-mics)
 * [Thank You](#thank-you)
 * [Helpful Links](#helpful-links)
 
@@ -181,14 +181,6 @@ As always, if you’re having trouble, reach out. Our mentors and community memb
 
 - - -
 
-## New to Looping? Start Here!
-
-Getting started can feel like a lot. Our Quick Start Guide is a great place to begin, with information to help you understand the process and find your way.
-
-* [Loop and Learn Quick Start Guide](https://www.loopandlearn.org/quick-start-guide)
-
-- - -
-
 ## A Conversation with Nightscout Foundation’s Wes Nordgren
 
 Wes Nordgren, Nightscout Foundation’s new President, recently joined us to share some history and his vision for the foundation in the next few years. It was a great and moving conversation and we urge everyone to [watch the recorded conversation](https://youtu.be/woBdHC4r-bA).
@@ -259,6 +251,29 @@ There is a tremendous amount of knowledge shared in our Facebook groups. Here ar
 * [Eversense with Loop](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4685597731696694)
 * [Tandem Mobi and Eversense](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4688248194764981)
 * [Running with OS-AID](https://www.facebook.com/groups/1351938092206709/?multi_permalinks=2338389760228199)
+
+- - -
+
+## Upcoming Open Mics
+
+_<span translate="no">Loop and Learn</span>_: Informal Discussion (`Open Mic`) virtual meetings are scheduled on the second Thursday of each month and the fourth Saturday of each month.
+
+The Italian `Open Mic` is still paused, so there is no meeting in January.
+
+#### Calendar
+
+| Topic | Recorded? | Time | Date |
+| - | - | - | - |
+| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 2nd Thursday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 19:00 UTC | 14 January 2027 |
+| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 23 January 2027 |
+
+#### Permanent Link to Join
+
+Both meetings use the same link every month: [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
+
+#### Time Zone Converter
+
+Need help figuring out when an event happens in your time zone? Try the [SavvyTime: UTC Converter](https://savvytime.com/converter/utc).
 
 - - -
 
