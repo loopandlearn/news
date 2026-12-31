@@ -49,7 +49,9 @@ Building has been harder than usual lately, and a lot is changing quickly. If yo
 
 An urgent situation has created challenges for people building their Loop, LoopCaregiver, LoopFollow and Trio apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
 
-Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.
+Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. It runs on Apple’s servers, so you don’t need a Mac.
+
+**Why is another option needed?** Many people build their apps with a web browser, using GitHub. GitHub does the work on a shared pool of Mac computers. Lately there have not been enough of those Macs for everyone, so many builds wait a long time and then fail. It is not something you did wrong. Xcode Cloud does not use GitHub’s Macs, so it avoids this problem.
 
 ### Build Now or Wait?
 
