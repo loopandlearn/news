@@ -419,17 +419,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#short-steps-for-xcode-cloud" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Short Steps for Xcode Cloud
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#customizations-are-coming-to-xcode-cloud" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4544,17 +4533,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#short-steps-for-xcode-cloud" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Short Steps for Xcode Cloud
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#customizations-are-coming-to-xcode-cloud" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4780,7 +4758,6 @@
 <li><a href="#dont-panic-we-can-help">Don’t Panic: We Can Help!</a></li>
 <li><a href="#xcode-cloud-a-new-build-option">Xcode Cloud: A New Build Option</a><ul>
 <li><a href="#build-now-or-wait">Build Now or Wait?</a></li>
-<li><a href="#short-steps-for-xcode-cloud">Short Steps for Xcode Cloud</a></li>
 <li><a href="#customizations-are-coming-to-xcode-cloud">Customizations Are Coming to Xcode Cloud</a></li>
 </ul>
 </li>
@@ -4805,43 +4782,34 @@
 <hr />
 <h2 id="dont-panic-we-can-help">Don’t Panic: We Can Help!<a class="headerlink" href="#dont-panic-we-can-help" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>Building has been harder than usual lately, and a lot is changing quickly. If your app has plenty of time left, you do not need to do anything today. If your app expires soon, there is a way to build it, and there are people ready to help you.</p>
-<p><strong>Less than a week left on your build?</strong> Ask for help now. <em><span translate="no">Loop and Learn</span></em> mentors have been helping people in this situation get a new version, so they are not left without their app. Post in the <a href="https://www.facebook.com/groups/LOOPandLEARN">Loop and Learn Facebook group</a> and say which app you use and the date it expires.</p>
+<p><strong>Less than a week left on your build?</strong> Ask for help now. <em><span translate="no">Loop and Learn</span></em> mentors have been helping people in this situation get a new version, so they are not left without their app. Say which app you use and the date it expires.</p>
+<p><strong>Where to ask for help and find the latest news:</strong></p>
+<ul>
+<li><strong>Any app:</strong> <a href="https://www.facebook.com/groups/LOOPandLEARN">Loop and Learn Facebook group</a></li>
+<li><strong>Loop and LoopCaregiver:</strong> <a href="https://loop.zulipchat.com/#narrow/channel/209438-Build-Issues/topic/Browser.20build.20errors/with/653318644">Build Issues on Loop Zulipchat</a></li>
+<li><strong>LoopFollow:</strong> <a href="https://www.facebook.com/groups/loopfollowlnl">LoopFollow Facebook group</a></li>
+<li><strong>Trio:</strong> <a href="https://www.facebook.com/groups/diytrio">Trio Facebook group</a> or <a href="https://discord.gg/FnwFEFUwXE">Trio Discord</a></li>
+</ul>
 <hr />
 <h2 id="xcode-cloud-a-new-build-option">Xcode Cloud: A New Build Option<a class="headerlink" href="#xcode-cloud-a-new-build-option" title="Anchor link to this Header on this Page">&para;</a></h2>
-<p>An urgent situation has created challenges for people building their Loop, Trio and LoopFollow apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.</p>
-<p>Xcode Cloud is Apple’s build service. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.</p>
+<p>An urgent situation has created challenges for people building their Loop, LoopCaregiver, LoopFollow and Trio apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.</p>
+<p>Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.</p>
 <h3 id="build-now-or-wait">Build Now or Wait?<a class="headerlink" href="#build-now-or-wait" title="Anchor link to this Header on this Page">&para;</a></h3>
 <ul>
-<li><strong>Your app expires within the next 30 days:</strong> build now with Xcode Cloud<ul>
-<li>If you use customizations, read <a href="#customizations-are-coming-to-xcode-cloud">the section about them</a> first</li>
-<li>If you use the released version of Trio, see the note for Trio below</li>
+<li><strong>Your app expires within the next one to two weeks:</strong> you can build some apps with Xcode Cloud; for others, <a href="#dont-panic-we-can-help">ask mentors for help</a><ul>
+<li>If you use customizations for Loop, read <a href="#customizations-are-coming-to-xcode-cloud">the section about them</a> first</li>
 </ul>
 </li>
 <li><strong>You have more time than that:</strong> wait for the flurry of updates to settle; the steps are still changing, and building should be easier once they do</li>
 </ul>
-<p>To find the date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.</p>
-<p><strong>Trio:</strong> For now, Xcode Cloud works only with the <code>dev</code> branch, the development version of Trio. Do not switch to <code>dev</code> only to use Xcode Cloud. If you use the released version and your app expires soon, ask for help.</p>
-<h3 id="short-steps-for-xcode-cloud">Short Steps for Xcode Cloud<a class="headerlink" href="#short-steps-for-xcode-cloud" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>You need a paid Apple Developer account, a free GitHub account and an iPhone. You set it up once. These steps are for the Loop app:</p>
-<ol>
-<li>In the TestFlight app, open your Loop app, if you have it there, and turn off <strong>Automatic Updates</strong></li>
-<li>On your iPhone, open <a href="https://loopkit.github.io/loopdocs/build/xcode-cloud-setup/">Set Up Xcode Cloud</a> in Safari, and choose the guide that fits you: one is for people who have built with a browser, and the other is for everyone else</li>
-<li>Follow the guide to add a shortcut to your iPhone; the shortcut does much of the work</li>
-<li>Run the shortcut when the guide tells you to, choose <code>main</code>, the released version, and start your build</li>
-<li>When the build appears in TestFlight, install it over the app you have; <strong>do not delete your app first</strong>, so you keep your settings and history</li>
-</ol>
-<p>After that, stop your GitHub builds, so you are not using both methods. Your app expires 90 days after it was built, so put a reminder in your calendar to install a new build every month.</p>
-<p>Full instructions for each app:</p>
-<ul>
-<li><a href="https://loopkit.github.io/loopdocs/build/xcode-cloud/">Loop: Build with Xcode Cloud</a></li>
-<li><a href="https://loopfollowdocs.org/build/lf-xcode-cloud/">LoopFollow: Build with Xcode Cloud</a></li>
-<li><a href="https://triodocs.org/install/build/browser/xcode-cloud/">Trio: Build with Xcode Cloud</a> (<code>dev</code> branch only, for now)</li>
-</ul>
+<p>To find the expiration date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.</p>
+<p><strong>Which apps are ready for Xcode Cloud?</strong> This is moving so fast that any list here would soon be out of date. Before you build, check for the latest news in the places listed under <a href="#dont-panic-we-can-help">Don’t Panic: We Can Help!</a> For Loop, also see <a href="https://loopkit.github.io/loopdocs/build/xcode-cloud/">Build with Xcode Cloud</a> in LoopDocs.</p>
 <h3 id="customizations-are-coming-to-xcode-cloud">Customizations Are Coming to Xcode Cloud<a class="headerlink" href="#customizations-are-coming-to-xcode-cloud" title="Anchor link to this Header on this Page">&para;</a></h3>
-<p>If you use <em><span translate="no">Loop and Learn</span></em> customizations with Loop, you have not been forgotten. The developers have written a change that lets Xcode Cloud use the customizations you added to <code>build_loop.yml</code>, the same way the GitHub build does. It has worked in test builds and is now being reviewed. We expect it in a Loop release soon.</p>
+<p>If you use <em><span translate="no">Loop and Learn</span></em> customizations with Loop, you have not been forgotten. Xcode Cloud will use the customizations you added to <code>build_loop.yml</code>, the same way the GitHub build does, starting with the planned release of Loop v3.14.18. That release may already be out by the time you read this, so check the <a href="https://loopkit.github.io/loopdocs/version/releases/">Loop Release Notes</a>. The Loop <code>dev</code> branch already supports customizations.</p>
 <ul>
-<li><strong>If you have time on your build:</strong> wait for that release</li>
-<li><strong>If your app expires soon:</strong> ask for help before you build; until that release, Xcode Cloud leaves out customizations in <code>build_loop.yml</code> without telling you, and some of them change how Loop doses</li>
+<li><strong>If you have time on your build:</strong> wait for v3.14.18</li>
+<li><strong>If your app expires soon and v3.14.18 is not out yet:</strong> ask for help before you build; with v3.14.17, Xcode Cloud leaves out customizations in <code>build_loop.yml</code> without telling you, and some of them change how Loop doses</li>
+<li><strong>If you use customizations with another app:</strong> only the ones you added to the build yml file, such as <code>build_trio.yml</code>, may be left out; if you have any there, ask for help before you build</li>
 </ul>
 <h3 id="thank-you-to-our-builders-and-helpers">Thank You to Our Builders and Helpers<a class="headerlink" href="#thank-you-to-our-builders-and-helpers" title="Anchor link to this Header on this Page">&para;</a></h3>
 <p>This has been an enormous community effort. Our global team has been working around the clock to help builders navigate the changes, troubleshoot problems, and keep their apps running. We are especially grateful to the developers who have stepped up to find solutions during this rapidly changing situation, and to the mentors and volunteers helping people through the process.</p>
@@ -4856,7 +4824,7 @@
 <li>If you participated in Xcode Cloud testing, build again and install the new version.</li>
 <li>Loop now displays its expiration date and warns you before it stops working.</li>
 <li>Automatic builds are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See <a href="https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds">Automatic Builds</a>.</li>
-<li><strong>Check your customizations!</strong> Only those in the <code>patches</code> folder of your fork are included. Customizations added by editing <code>build_loop.yml</code> are left out without warning, for now. This can affect how Loop doses. See <a href="#customizations-are-coming-to-xcode-cloud">Customizations Are Coming to Xcode Cloud</a>.</li>
+<li><strong>Check your customizations!</strong> With v3.14.17, only those in the <code>patches</code> folder of your fork are included. Customizations added by editing <code>build_loop.yml</code> are left out without warning. This can affect how Loop doses. See <a href="#customizations-are-coming-to-xcode-cloud">Customizations Are Coming to Xcode Cloud</a>.</li>
 </ul>
 <p>More information:</p>
 <ul>
@@ -4922,7 +4890,7 @@
 <hr />
 <h2 id="dont-wait-until-your-build-is-about-to-expire">Don’t Wait Until Your Build Is About to Expire!<a class="headerlink" href="#dont-wait-until-your-build-is-about-to-expire" title="Anchor link to this Header on this Page">&para;</a></h2>
 <p>We know life gets busy. Sometimes rebuilding an app slips down the to-do list until that expiration date is suddenly right around the corner. Please don’t wait until the last minute to build or ask for help!</p>
-<p><strong>Right now is a little different:</strong> if your app has more than 30 days left, it is fine to wait for the updates to settle. Check your expiration date today, and put it on your calendar.</p>
+<p><strong>Right now is a little different:</strong> if your app has more than two weeks left, it is fine to wait for the updates to settle. Check your expiration date today, and put it on your calendar.</p>
 <p><strong>Schedule rebuilding on your calendar as a recurring event, and give yourself a couple weeks’ lead time.</strong></p>
 <p>Build processes change, Apple Developer accounts can need attention, and GitHub or Xcode Cloud builds can encounter problems. Getting started early gives you time to work through those issues without the added pressure of an app that’s about to expire.</p>
 <p>As always, if you’re having trouble, reach out. Our mentors and community members are here to help.</p>
