@@ -11,7 +11,6 @@ Published on 31 December 2026
 * [Don’t Panic: We Can Help!](#dont-panic-we-can-help)
 * [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
 	* [Build Now or Wait?](#build-now-or-wait)
-	* [Short Steps for Xcode Cloud](#short-steps-for-xcode-cloud)
 	* [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud)
 * [Version Updates](#version-updates)
 	* [Loop 3.14.17](#loop-31417)
@@ -35,51 +34,40 @@ Published on 31 December 2026
 
 Building has been harder than usual lately, and a lot is changing quickly. If your app has plenty of time left, you do not need to do anything today. If your app expires soon, there is a way to build it, and there are people ready to help you.
 
-**Less than a week left on your build?** Ask for help now. _<span translate="no">Loop and Learn</span>_ mentors have been helping people in this situation get a new version, so they are not left without their app. Post in the [Loop and Learn Facebook group](https://www.facebook.com/groups/LOOPandLEARN) and say which app you use and the date it expires.
+**Less than a week left on your build?** Ask for help now. _<span translate="no">Loop and Learn</span>_ mentors have been helping people in this situation get a new version, so they are not left without their app. Say which app you use and the date it expires.
+
+**Where to ask for help and find the latest news:**
+
+* **Any app:** [Loop and Learn Facebook group](https://www.facebook.com/groups/LOOPandLEARN)
+* **Loop and LoopCaregiver:** [Build Issues on Loop Zulipchat](https://loop.zulipchat.com/#narrow/channel/209438-Build-Issues/topic/Browser.20build.20errors/with/653318644)
+* **LoopFollow:** [LoopFollow Facebook group](https://www.facebook.com/groups/loopfollowlnl)
+* **Trio:** [Trio Facebook group](https://www.facebook.com/groups/diytrio) or [Trio Discord](https://discord.gg/FnwFEFUwXE)
 
 - - -
 
 ## Xcode Cloud: A New Build Option
 
-An urgent situation has created challenges for people building their Loop, Trio and LoopFollow apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
+An urgent situation has created challenges for people building their Loop, LoopCaregiver, LoopFollow and Trio apps. In response, developers have been working hard to provide another option and are currently recommending Xcode Cloud.
 
-Xcode Cloud is Apple’s build service. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.
+Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. It runs on Apple’s servers, so you don’t need a Mac, and it provides an alternative when GitHub’s Mac build machines are busy.
 
 ### Build Now or Wait?
 
-* **Your app expires within the next 30 days:** build now with Xcode Cloud
-    * If you use customizations, read [the section about them](#customizations-are-coming-to-xcode-cloud) first
-    * If you use the released version of Trio, see the note for Trio below
+* **Your app expires within the next one to two weeks:** you can build some apps with Xcode Cloud; for others, [ask mentors for help](#dont-panic-we-can-help)
+    * If you use customizations for Loop, read [the section about them](#customizations-are-coming-to-xcode-cloud) first
 * **You have more time than that:** wait for the flurry of updates to settle; the steps are still changing, and building should be easier once they do
 
-To find the date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.
+To find the expiration date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.
 
-**Trio:** For now, Xcode Cloud works only with the `dev` branch, the development version of Trio. Do not switch to `dev` only to use Xcode Cloud. If you use the released version and your app expires soon, ask for help.
-
-### Short Steps for Xcode Cloud
-
-You need a paid Apple Developer account, a free GitHub account and an iPhone. You set it up once. These steps are for the Loop app:
-
-1. In the TestFlight app, open your Loop app, if you have it there, and turn off **Automatic Updates**
-1. On your iPhone, open [Set Up Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud-setup/) in Safari, and choose the guide that fits you: one is for people who have built with a browser, and the other is for everyone else
-1. Follow the guide to add a shortcut to your iPhone; the shortcut does much of the work
-1. Run the shortcut when the guide tells you to, choose `main`, the released version, and start your build
-1. When the build appears in TestFlight, install it over the app you have; **do not delete your app first**, so you keep your settings and history
-
-After that, stop your GitHub builds, so you are not using both methods. Your app expires 90 days after it was built, so put a reminder in your calendar to install a new build every month.
-
-Full instructions for each app:
-
-* [Loop: Build with Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud/)
-* [LoopFollow: Build with Xcode Cloud](https://loopfollowdocs.org/build/lf-xcode-cloud/)
-* [Trio: Build with Xcode Cloud](https://triodocs.org/install/build/browser/xcode-cloud/) (`dev` branch only, for now)
+**Which apps are ready for Xcode Cloud?** This is moving so fast that any list here would soon be out of date. Before you build, check for the latest news in the places listed under [Don’t Panic: We Can Help!](#dont-panic-we-can-help) For Loop, also see [Build with Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud/) in LoopDocs.
 
 ### Customizations Are Coming to Xcode Cloud
 
-If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, you have not been forgotten. The developers have written a change that lets Xcode Cloud use the customizations you added to `build_loop.yml`, the same way the GitHub build does. It has worked in test builds and is now being reviewed. We expect it in a Loop release soon.
+If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, you have not been forgotten. Xcode Cloud will use the customizations you added to `build_loop.yml`, the same way the GitHub build does, starting with the planned release of Loop v3.14.18. That release may already be out by the time you read this, so check the [Loop Release Notes](https://loopkit.github.io/loopdocs/version/releases/). The Loop `dev` branch already supports customizations.
 
-* **If you have time on your build:** wait for that release
-* **If your app expires soon:** ask for help before you build; until that release, Xcode Cloud leaves out customizations in `build_loop.yml` without telling you, and some of them change how Loop doses
+* **If you have time on your build:** wait for v3.14.18
+* **If your app expires soon and v3.14.18 is not out yet:** ask for help before you build; with v3.14.17, Xcode Cloud leaves out customizations in `build_loop.yml` without telling you, and some of them change how Loop doses
+* **If you use customizations with another app:** only the ones you added to the build yml file, such as `build_trio.yml`, may be left out; if you have any there, ask for help before you build
 
 ### Thank You to Our Builders and Helpers
 
@@ -102,7 +90,7 @@ Building with a browser is not recommended right now. See [Build Now or Wait?](#
 * If you participated in Xcode Cloud testing, build again and install the new version.
 * Loop now displays its expiration date and warns you before it stops working.
 * Automatic builds are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See [Automatic Builds](https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds).
-* **Check your customizations!** Only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` are left out without warning, for now. This can affect how Loop doses. See [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud).
+* **Check your customizations!** With v3.14.17, only those in the `patches` folder of your fork are included. Customizations added by editing `build_loop.yml` are left out without warning. This can affect how Loop doses. See [Customizations Are Coming to Xcode Cloud](#customizations-are-coming-to-xcode-cloud).
 
 More information:
 
@@ -179,7 +167,7 @@ Thank you to everyone contributing code, ideas, bug reports, documentation, and 
 
 We know life gets busy. Sometimes rebuilding an app slips down the to-do list until that expiration date is suddenly right around the corner. Please don’t wait until the last minute to build or ask for help!
 
-**Right now is a little different:** if your app has more than 30 days left, it is fine to wait for the updates to settle. Check your expiration date today, and put it on your calendar.
+**Right now is a little different:** if your app has more than two weeks left, it is fine to wait for the updates to settle. Check your expiration date today, and put it on your calendar.
 
 **Schedule rebuilding on your calendar as a recurring event, and give yourself a couple weeks’ lead time.**
 
