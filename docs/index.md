@@ -8,6 +8,7 @@ Published on 31 December 2026
 
 ## In this edition:
 
+* [Upcoming Open Mics](#upcoming-open-mics)
 * [Don’t Panic: We Can Help!](#dont-panic-we-can-help)
 * [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
 	* [Build Now or Wait?](#build-now-or-wait)
@@ -24,9 +25,31 @@ Published on 31 December 2026
 * [HORMONITOR: Helping AID Understand More About Life](#hormonitor-helping-aid-understand-more-about-life)
 * [Celebrating with Alcohol?](#celebrating-with-alcohol)
 * [FaceBook Q&A](#facebook-qa)
-* [Upcoming Open Mics](#upcoming-open-mics)
 * [Thank You](#thank-you)
 * [Helpful Links](#helpful-links)
+
+- - -
+
+## Upcoming Open Mics
+
+_<span translate="no">Loop and Learn</span>_: Informal Discussion (`Open Mic`) virtual meetings are scheduled on the second Thursday of each month and the fourth Saturday of each month.
+
+The Italian `Open Mic` is still paused, so there is no meeting in January.
+
+#### Calendar
+
+| Topic | Recorded? | Time | Date |
+| - | - | - | - |
+| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 2nd Thursday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 19:00 UTC | 14 January 2027 |
+| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 23 January 2027 |
+
+#### Permanent Link to Join
+
+Both meetings use the same link every month: [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
+
+#### Time Zone Converter
+
+Need help figuring out when an event happens in your time zone? Try the [SavvyTime: UTC Converter](https://savvytime.com/converter/utc).
 
 - - -
 
@@ -251,29 +274,6 @@ There is a tremendous amount of knowledge shared in our Facebook groups. Here ar
 * [Eversense with Loop](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4685597731696694)
 * [Tandem Mobi and Eversense](https://www.facebook.com/groups/2161109864145506/?multi_permalinks=4688248194764981)
 * [Running with OS-AID](https://www.facebook.com/groups/1351938092206709/?multi_permalinks=2338389760228199)
-
-- - -
-
-## Upcoming Open Mics
-
-_<span translate="no">Loop and Learn</span>_: Informal Discussion (`Open Mic`) virtual meetings are scheduled on the second Thursday of each month and the fourth Saturday of each month.
-
-The Italian `Open Mic` is still paused, so there is no meeting in January.
-
-#### Calendar
-
-| Topic | Recorded? | Time | Date |
-| - | - | - | - |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 2nd Thursday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 19:00 UTC | 14 January 2027 |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 23 January 2027 |
-
-#### Permanent Link to Join
-
-Both meetings use the same link every month: [loopandlearn.org/zoom](https://loopandlearn.org/zoom)
-
-#### Time Zone Converter
-
-Need help figuring out when an event happens in your time zone? Try the [SavvyTime: UTC Converter](https://savvytime.com/converter/utc).
 
 - - -
 
