@@ -17,9 +17,9 @@ Published on 31 December 2026
 * [HORMONITOR: Helping AID Understand More About Life](#hormonitor-helping-aid-understand-more-about-life)
 * [Xcode Cloud: A New Build Option](#xcode-cloud-a-new-build-option)
 	* [Build Now or Wait?](#build-now-or-wait)
-	* [Loop Customizations Now Work with Xcode Cloud](#loop-customizations-now-work-with-xcode-cloud)
+	* [Customizations for the Loop App Now Work with Xcode Cloud](#customizations-for-the-loop-app-now-work-with-xcode-cloud)
 * [Version Updates](#version-updates)
-	* [Loop 3.14.17 and 3.14.18](#loop-31417-and-31418)
+	* [Loop App v3.14.17 and v3.14.18](#loop-app-v31417-and-v31418)
 	* [Trio 1.1.0](#trio-110)
 	* [LoopFollow 9.0 and 9.1.0](#loopfollow-90-and-910)
 * [Don’t Wait Until Your Build Is About to Expire!](#dont-wait-until-your-build-is-about-to-expire)
@@ -40,8 +40,8 @@ The Italian `Open Mic` is still paused, so there is no meeting in January.
 
 | Topic | Recorded? | Time | Date |
 | - | - | - | - |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 2nd Thursday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 19:00 UTC | 14 January 2027 |
-| _<span translate="no">Loop and Learn</span>_: Informal Discussion<br>`Open Mic` on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 23 January 2027 |
+| _<span translate="no">Loop and Learn</span>_<br>Informal Discussion<br>`Open Mic`&nbsp;on 2nd Thursday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 19:00 UTC | 14 January 2027 |
+| _<span translate="no">Loop and Learn</span>_<br>Informal Discussion<br>`Open Mic`&nbsp;on 4th Saturday<br>[Zoom](https://zoom.us/j/99366922798?pwd=sTOc5JdKLGgLlmKYxX23dabiRM8Gk2.1) | no | 21:00 UTC | 23 January 2027 |
 
 #### Permanent Link to Join
 
@@ -57,7 +57,7 @@ Need help figuring out when an event happens in your time zone? Try the [SavvyTi
 
 Building has been harder than usual lately, and a lot is changing quickly. If your app has plenty of time left, you do not need to do anything today. If your app expires soon, there is a way to build it, and there are people ready to help you.
 
-**Less than a week left on your build?** Ask for help now. _<span translate="no">Loop and Learn</span>_ mentors have been helping people in this situation get a new version, so they are not left without their app. Say which app you use and the date it expires.
+**Less than a week left on your build?** Ask for help now. Our mentors have been helping people in this situation get a new version, so they are not left without their app. Say which app you use and the date it expires.
 
 **Where to ask for help and find the latest news:**
 
@@ -136,16 +136,16 @@ Xcode Cloud is Apple’s build service, and you set it up once, on your iPhone. 
 ### Build Now or Wait?
 
 * **Your app expires within the next one to two weeks:** you can build some apps with Xcode Cloud; for others, [ask mentors for help](#dont-panic-we-can-help)
-    * If you use customizations for Loop, build v3.14.18 or newer, and read [the section about them](#loop-customizations-now-work-with-xcode-cloud) first
+    * If you use customizations for Loop, build v3.14.18 or newer, and read [the section about them](#customizations-for-the-loop-app-now-work-with-xcode-cloud) first
 * **You have more time than that:** wait for the flurry of updates to settle; the steps are still changing, and building should be easier once they do
 
 To find the expiration date, look at the bottom of Settings in the Loop app, or look at your app in TestFlight.
 
 **Which apps are ready for Xcode Cloud?** This is moving so fast that any list here would soon be out of date. Before you build, check for the latest news in the places listed under [Don’t Panic: We Can Help!](#dont-panic-we-can-help) For Loop, also see [Build with Xcode Cloud](https://loopkit.github.io/loopdocs/build/xcode-cloud/) in LoopDocs.
 
-### Loop Customizations Now Work with Xcode Cloud
+### Customizations for the Loop App Now Work with Xcode Cloud
 
-If you use _<span translate="no">Loop and Learn</span>_ customizations with Loop, your wait is over. Starting with Loop v3.14.18, released 31 December 2026, Xcode Cloud uses the customizations you added to `build_loop.yml`, the same way the GitHub build does. It also uses those in the `patches` folder of your fork.
+If you use customizations with the Loop app, your wait is over. Starting with Loop v3.14.18, released 31 December 2026, Xcode Cloud uses the customizations you added to `build_loop.yml`, the same way the GitHub build does. It also uses those in the `patches` folder of your fork.
 
 * **Before your next build:** check `build_loop.yml` in your fork and remove any customization you no longer want; the ones listed there are included in every build, even those Apple starts automatically on Sunday, and some of them change how Loop doses
 * **If you built v3.14.17 or older with Xcode Cloud:** customizations in `build_loop.yml` were left out without telling you; build v3.14.18 to get them back
@@ -160,23 +160,23 @@ This has been an enormous community effort. Our global team has been working aro
 
 ## Version Updates
 
-### Loop 3.14.17 and 3.14.18
+### Loop App v3.14.17 and v3.14.18
 
-**Loop 3.14.17** was released 29 December 2026:
+**Loop v3.14.17** was released 29 December 2026:
 
 * Fixes an occasional crash when opening the Loop app; you do not need to build again just for this
 * An app built with Xcode Cloud now displays its expiration date and warns you before it stops working
 * Automatic builds with Xcode Cloud are now available for the Loop app, and are still being tested. When they are on, Apple builds the latest version every Sunday. You still install it from TestFlight. See [Automatic Builds](https://loopkit.github.io/loopdocs/build/xcode-cloud-update/#automatic-builds).
 
-**Loop 3.14.18** followed on 31 December 2026. It is for people who build with Xcode Cloud and use customizations. The Loop app itself is identical to 3.14.17 except for the version number.
+**Loop v3.14.18** followed on 31 December 2026. It is for people who build with Xcode Cloud and use customizations. The Loop app itself is identical to v3.14.17 except for the version number.
 
-* Xcode Cloud now uses the customizations you added to `build_loop.yml`. **Check that file before your next build.** See [Loop Customizations Now Work with Xcode Cloud](#loop-customizations-now-work-with-xcode-cloud).
+* Xcode Cloud now uses the customizations you added to `build_loop.yml`. **Check that file before your next build.** See [Customizations for the Loop App Now Work with Xcode Cloud](#customizations-for-the-loop-app-now-work-with-xcode-cloud).
 
 **Do you need to build again?**
 
-* **Xcode Cloud, with customizations in `build_loop.yml`:** yes, build 3.14.18
-* **Xcode Cloud, version older than 3.14.17:** yes, because that app does not warn you before it stops working
-* **Xcode Cloud, 3.14.17 without customizations:** no
+* **Xcode Cloud, with customizations in `build_loop.yml`:** yes, build v3.14.18
+* **Xcode Cloud, version older than v3.14.17:** yes, because that app does not warn you before it stops working
+* **Xcode Cloud, v3.14.17 without customizations:** no
 * **Everyone else:** not unless your app is about to expire; building with a browser is not recommended right now, so see [Build Now or Wait?](#build-now-or-wait) to decide what to do
 
 More information:
@@ -230,7 +230,7 @@ There are also improvements to the insulin activity graph, IOB forecast, Apple W
 * LF Hub now identifies whether the latest BG reading came from Dexcom or Nightscout
 * Improved graph and statistics displays
 * A more visible Confirm button when activating or canceling a remote override
-* Clearer identifier names when building additional LoopFollow apps
+* Clearer identifier names when you build more than one LoopFollow app
 
 The iOS 9.1.0 release introduces support for Xcode Cloud building.
 
@@ -244,7 +244,7 @@ More information:
 * [LoopFollow 9.1.0 Android Announcement](https://www.facebook.com/groups/loopfollowlnl/permalink/1872602200528801)
 * [LF Hub Overview](https://loopfollowdocs.org/hub/lf-hub-overview/)
 * [LoopFollow for Android](https://loopfollowdocs.org/android/lf-android/)
-* [Full LoopFollow Release History](https://loopfollowdocs.org/faqs/lf-history/)
+* [LoopFollow Release History](https://loopfollowdocs.org/faqs/lf-history/)
 
 Thank you to everyone contributing code, ideas, bug reports, documentation, and testing. These releases represent a tremendous amount of community effort!
 
